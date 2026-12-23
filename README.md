@@ -91,11 +91,17 @@ Tests cover documented missing markers, quoted CSV commas, duplicate semantics, 
 
 ## GitHub submission
 
-This directory is an independent Git repository. To publish it, create an empty GitHub repository in your account, then run:
+Repository: [septaneuron-ai-ml-internship](https://github.com/AdeelEjaz123/septaneuron-ai-ml-internship).
+
+To download the project:
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/invoice-audit.git
-git push -u origin main
+git clone https://github.com/AdeelEjaz123/septaneuron-ai-ml-internship.git
+cd septaneuron-ai-ml-internship
 ```
 
-Submit that repository's URL and ensure reviewers have access. Do not reuse the unrelated parent directory's repository. The included raw data is synthetic training data; real financial datasets should not be committed publicly.
+Follow the installation and execution instructions above. The included raw data is synthetic training data; real financial datasets should not be committed publicly.
+
+## Author
+
+[Adeel Ejaz](https://www.linkedin.com/in/adeel-ejaz1/) is a Computer Science graduate from COMSATS University Islamabad building practical AI, machine learning, RAG, and full-stack software systems.

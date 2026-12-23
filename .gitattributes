@@ -1,0 +1,5 @@
+# Keep original dataset bytes identical across Windows and Unix checkouts.
+data/raw/** -text
+
+# Generated artifacts remain reproducible across platforms.
+reports/** text eol=lf

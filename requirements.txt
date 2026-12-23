@@ -1,0 +1,11 @@
+pandas==2.2.3
+numpy==2.2.6
+pytest==8.3.5
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+six==1.17.0
+colorama==0.4.6
+iniconfig==2.1.0
+packaging==25.0
+pluggy==1.5.0

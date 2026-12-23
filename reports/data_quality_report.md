@@ -1,0 +1,11 @@
+This audit examines 50,000 invoice headers and 150,000 line items without modifying source records. Future invoice dates are assessed against the snapshot, December 22, 2026, rather than execution time. Missing percentages, distributions, and quantiles appear in the JSON.
+
+Header invoice identifiers contain 250 duplicates beyond their first occurrence. These may cause duplicate payments or multiply detail rows during joins. Reconciliation excludes ambiguous headers until identifiers can be investigated. There are 505 missing vendor identifiers; 1,200 distinct vendors remain after whitespace trimming and missing exclusion. Missing suppliers undermine attribution, payment controls, and vendor risk analysis. Recover identifiers from records before downstream processing.
+
+Line items contain 460 negative quantities, 0 zero quantities, and 0 fractional quantities. Such entries violate the positive whole quantity convention and can distort volumes and balances. Investigate credit notes separately and apply documented validation rules. Negative unit prices occur in 210 rows and require verification.
+
+Tax rates contain 295 invalid values, including 295 outside the permitted zero to one range. Missing rates are reported separately. These fictional bounds are training conventions, not jurisdictional tax advice. Tax arithmetic differs beyond tolerance in 295 headers, using decimal arithmetic and half up rounding. Verify source calculations before proposing corrections.
+
+There are 195 future invoice dates and 0 due dates preceding invoice dates. Investigate entry errors and period cutoff effects. Future due dates alone are acceptable. Relationship checks identify 240 orphan detail rows, which can disconnect expenses from invoices.
+
+Currency normalization changes 555 header values. Compare monetary quantiles within normalized currencies; pooled figures have no common monetary unit. Prioritize identifier repair, required fields, numeric validation, and reconciliation. Preserve originals, quarantine suspect records during later cleaning, and rerun these checks after approved remediation. Issue counts overlap; summing them does not measure unique affected records. Maintain decisions and review exceptions with finance before acceptance.
